@@ -116,6 +116,16 @@ GPU 서버는 이미 시작된 시간의 남은 분을 환원하지 않습니다
 - 요금: https://renpod.kr/pricing · 환불 정책: https://renpod.kr/refund-policy
 - 이용약관: https://renpod.kr/terms · 이용 제한 정책: https://renpod.kr/acceptable-use
 
+## 화면으로 보기
+
+![렌포드 GPU 서버 임대 흐름](images/rental-flow-card.png)
+
+![GPU 목록 필터 사용 방법](images/gpu-list-filters.png)
+
+![요금을 구성하는 네 가지 항목](images/pricing-four-cost-items.png)
+
+![GPU 서버에서 학습 작업을 돌리는 순서](images/training-workflow.png)
+
 ## 키워드
 
 GPU 서버 임대, GPU 서버 대여, GPU 렌탈, 클라우드 GPU 임대, GPU 시간제 과금, GPU 서버 시간당, 원화 결제 GPU, 한국 GPU 클라우드, GPU 서버 SSH 접속, 딥러닝 GPU 서버, LLM 서빙 GPU, 윈도우 PC 임대, 렌포드 API, RTX 4090 임대, A100 임대, H100 임대
