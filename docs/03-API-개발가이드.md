@@ -4,6 +4,8 @@ renpod 고객 API(`/api/v1`)를 처음 쓰는 개발자를 위한 개발가이�
 
 관련 문서: [README](../README.md) · [03-1 서버·주문·접속](03-1-API-서버-주문-접속.md) · [03-2 지갑·저장공간·전송량](03-2-API-지갑-저장공간-전송량.md) · [03-3 키·문의·계정](03-3-API-키-문의-계정.md) · [연동 가이드](04-연동-가이드.md) · [요금과 결제](05-요금과-결제.md)
 
+![렌포드 GPU 서버 임대 흐름](../images/rental-flow-card.png)
+
 ## 1. 기본 정보
 
 | 항목 | 값 |
@@ -56,6 +58,8 @@ renpod 고객 API(`/api/v1`)를 처음 쓰는 개발자를 위한 개발가이�
 | 계정 탈퇴 | `GET·POST /account/withdrawal` |
 | 진단 동의 | `POST /instances/{id}/diagnostic-consents`, `DELETE /diagnostic-consents/{id}` |
 
+![요금을 구성하는 네 가지 항목](../images/pricing-four-cost-items.png)
+
 ## 3. 공통 요청 규칙
 
 | 헤더 | 필수 | 설명 |
@@ -98,6 +102,8 @@ JSON 숫자로 보내거나 소수를 쓰지 않습니다. 정규식 `^[0-9]+$`�
 
 `status`가 `unknown`이면 새로 주문하지 말고 같은 작업을 다시 조회합니다. 파일 작업(`GET /file-jobs/{id}`)은 `state`가 `REQUESTED`, `QUIESCING`, `APPLYING`, `VERIFIED`, `FAILED`, `CANCELLED`, `UNKNOWN`이며, `UNKNOWN`은 저장소 결과를 확정하지 못한 상태이고 자동 재시도하지 않는다고 명세에 적혀 있습니다.
 
+![윈도우 PC 임대 흐름](../images/wpc-flow-steps.png)
+
 ## 6. 오류 형식
 
 오류 본문은 `{"error": "<오류 코드>"}` 형태입니다.
@@ -133,6 +139,8 @@ JSON 숫자로 보내거나 소수를 쓰지 않습니다. 정규식 `^[0-9]+$`�
 3. 값이 없거나 현재 게시 버전과 다르면 `422 {"error":"AUP_CONSENT_REQUIRED"}`로 거절됩니다. 새 견적을 만들고 응답의 `aup_version`으로 다시 주문합니다.
 
 정책을 위반하면 서버가 즉시 중단되고 계정이 정지되며 남은 포인트가 몰수된다고 공개 문서에 명시되어 있습니다. 자동화 스크립트에서 이 값을 하드코딩하지 말고 매번 견적 응답에서 읽어 쓰세요.
+
+![GPU 모델·지역 필터](../images/gpu-list-model-region-filter.png)
 
 ## 8. 기본 흐름
 
