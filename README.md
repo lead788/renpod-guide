@@ -116,6 +116,10 @@ GPU 서버는 이미 시작된 시간의 남은 분을 환원하지 않습니다
 - 요금: https://renpod.kr/pricing · 환불 정책: https://renpod.kr/refund-policy
 - 이용약관: https://renpod.kr/terms · 이용 제한 정책: https://renpod.kr/acceptable-use
 
+## 활용 글 모음
+
+기능별 사용 순서와 연동 방법을 풀어 쓴 글 36편은 [posts 목록](posts/README.md)에서 볼 수 있습니다.
+
 ## 화면으로 보기
 
 ![렌포드 GPU 서버 임대 흐름](images/rental-flow-card.png)
